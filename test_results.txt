@@ -1,0 +1,4 @@
+	log-aggregator		coverage: 0.0% of statements
+ok  	log-aggregator/internal/api	(cached)	coverage: 64.5% of statements
+ok  	log-aggregator/internal/core	(cached)	coverage: 94.9% of statements
+ok  	log-aggregator/internal/storage	(cached)	coverage: 85.7% of statements

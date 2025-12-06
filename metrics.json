@@ -1,0 +1,10 @@
+{
+  "total_logs": 1,
+  "per_service": {
+    "payments": 1
+  },
+  "per_level": {
+    "error": 1
+  },
+  "last_updated": "2025-12-06T17:26:04+05:30"
+}
